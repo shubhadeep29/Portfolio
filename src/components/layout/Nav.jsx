@@ -74,7 +74,7 @@ export default function Nav({ coords }) {
         </ul>
 
         <div className="nav-right">
-          <span className="nav-coords">{coords || (onPubs ? 'ARCHIVE · VOL. I' : '22.5726°N  88.3639°E')}</span>
+          <span className="nav-coords">{coords || (onPubs ? 'ARCHIVE · VOL. I' : 'WEST BENGAL, IN')}</span>
           <button className="theme-toggle" onClick={toggle} aria-label="Toggle theme">
             {mode === 'light' ? '◐ Dark' : '◑ Light'}
           </button>
@@ -116,7 +116,7 @@ export default function Nav({ coords }) {
           })}
         </ul>
         <div className="nav-mobile-footer">
-          <span>{onPubs ? 'ARCHIVE · VOL. I' : '22.5726°N  88.3639°E'}</span>
+          <span>{onPubs ? 'ARCHIVE · VOL. I' : 'WEST BENGAL, IN'}</span>
           <button className="theme-toggle" onClick={toggle} aria-label="Toggle theme">
             {mode === 'light' ? '◐ Dark' : '◑ Light'}
           </button>

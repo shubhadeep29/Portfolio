@@ -136,7 +136,7 @@ export default function Hero() {
             SUBJECT · S.C.
           </div>
           <div style={{ position: 'absolute', bottom: 14, left: 14, fontFamily: 'var(--font-mono)', fontSize: '9.5px', letterSpacing: '0.16em', background: 'var(--paper)', border: '1px solid var(--ink)', padding: '5px 9px', textTransform: 'uppercase', zIndex: 3 }}>
-            22.5726° N · 88.3639° E
+            WEST BENGAL, IN
           </div>
           <div style={{ position: 'absolute', bottom: 14, right: 14, fontFamily: 'var(--font-mono)', fontSize: '9.5px', letterSpacing: '0.16em', background: 'var(--ink)', color: 'var(--paper)', border: '1px solid var(--ink)', padding: '5px 9px', textTransform: 'uppercase', zIndex: 3 }}>
             B.TECH · 2017

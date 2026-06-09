@@ -12,7 +12,7 @@ export const heroData = {
   ],
   tagline:
     "Full-Stack AI Engineer and React Native Specialist working at the intersection of performant cross-platform mobile apps, distributed backend architectures, and intelligent workflows. Currently Senior Software Developer at Syscentric Technologies.",
-  coords: "22.5726°N  88.3639°E",
+  coords: "West Bengal, IN",
 };
 
 export const aboutData = {
