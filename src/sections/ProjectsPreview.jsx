@@ -46,7 +46,7 @@ export default function ProjectsPreview() {
             </div>
           ))}
         </div>
-        <p style={{ fontSize: 17, lineHeight: 1.55, color: 'var(--ink-2)', margin: 0 }}>
+        <p style={{ fontSize: 'var(--fs-body)', lineHeight: 1.55, color: 'var(--ink-2)', margin: 0 }}>
           Products spanning Government Enterprise Resource Planning, UK and US online food delivery networks, Australian automotive rental platforms, and automated healthcare dashboards. Focused on <em>zero-lag rendering</em>, type safety, and monorepo modularity.
         </p>
       </div>
@@ -70,8 +70,8 @@ export default function ProjectsPreview() {
             onMouseLeave={e => { e.currentTarget.style.background = ''; e.currentTarget.style.paddingLeft = '0'; e.currentTarget.style.paddingRight = '0' }}
           >
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--muted)', letterSpacing: '0.1em' }}>- {String(pub.id).padStart(2, '0')}.</div>
-            <div style={{ fontFamily: 'var(--font-serif)', fontSize: 19, lineHeight: 1.32, fontWeight: 400, color: 'var(--ink)', fontVariationSettings: '"SOFT" 20' }} dangerouslySetInnerHTML={{ __html: pub.titleHtml }} />
-            <div style={{ fontFamily: 'var(--font-sans)', fontSize: '12.5px', color: 'var(--muted)', fontStyle: 'italic' }}>{pub.client}</div>
+            <div style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-title-md)', lineHeight: 1.32, fontWeight: 400, color: 'var(--ink)', fontVariationSettings: '"SOFT" 20' }} dangerouslySetInnerHTML={{ __html: pub.titleHtml }} />
+            <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-title-sm)', color: 'var(--muted)', fontStyle: 'italic' }}>{pub.client}</div>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 12, letterSpacing: '0.1em', textAlign: 'right', color: 'var(--ink)' }}>
               {pub.year}
               {pub.badges.includes('MOBILE') && (

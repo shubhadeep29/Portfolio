@@ -34,7 +34,7 @@ export default function About() {
             <p
               key={i}
               style={{
-                fontSize: '18.5px', lineHeight: 1.55, color: 'var(--ink-2)', margin: '0 0 18px',
+                fontSize: 'var(--fs-body-lg)', lineHeight: 1.55, color: 'var(--ink-2)', margin: '0 0 18px',
                 ...(i === 0 ? { '--drop-cap': 1 } : {}),
               }}
               dangerouslySetInnerHTML={{ __html: p }}
@@ -69,9 +69,9 @@ export default function About() {
                 <dt style={{ fontFamily: 'var(--font-mono)', fontSize: 10, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--muted)', paddingTop: 3 }}>
                   {f.dt}
                 </dt>
-                <dd style={{ margin: 0, color: 'var(--ink)', fontFamily: 'var(--font-serif)', fontSize: 15, lineHeight: 1.4 }}>
+                <dd style={{ margin: 0, color: 'var(--ink)', fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-body)', lineHeight: 1.4 }}>
                   {f.dd}
-                  {f.em && <em style={{ fontStyle: 'italic', color: 'var(--muted)', display: 'block', fontSize: '12.5px', marginTop: 2 }}>{f.em}</em>}
+                  {f.em && <em style={{ fontStyle: 'italic', color: 'var(--muted)', display: 'block', fontSize: 'var(--fs-detail)', marginTop: 2 }}>{f.em}</em>}
                 </dd>
               </div>
             ))}

@@ -124,10 +124,10 @@ export default function Runtime() {
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--accent)', letterSpacing: '0.16em', textTransform: 'uppercase' }}>
               Scene 01 · The Thread Bridge
             </div>
-            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 26, fontWeight: 400, margin: '12px 0 8px' }}>
+            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-title-xl)', fontWeight: 400, margin: '12px 0 8px' }}>
               React Native Bridge vs Direct JavaScript Interface (JSI)
             </h3>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: '13.5px', color: 'var(--muted)', lineHeight: 1.55 }}>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', color: 'var(--muted)', lineHeight: 1.55 }}>
               Legacy React Native serialized JSON payloads asynchronously across threads. JSI binds C++ host objects directly to the JS runtime. Toggle JSI mode to send events and watch particles bypass queue bottlenecks.
             </p>
             <div style={{ marginTop: 20, display: 'flex', gap: 10 }}>
@@ -203,10 +203,10 @@ export default function Runtime() {
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--accent)', letterSpacing: '0.16em', textTransform: 'uppercase' }}>
               Scene 02 · Lexical Closures
             </div>
-            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 26, fontWeight: 400, margin: '12px 0 8px' }}>
+            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-title-xl)', fontWeight: 400, margin: '12px 0 8px' }}>
               Career Closures: Encapsulating shipped code features
             </h3>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: '13.5px', color: 'var(--muted)', lineHeight: 1.55 }}>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', color: 'var(--muted)', lineHeight: 1.55 }}>
               A closure is the combination of a function bundled together with references to its surrounding state. Click an employer button below to invoke its private closure and reveal features Shubhadeep shipped.
             </p>
             <div style={{ marginTop: 20, display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 8 }}>
@@ -264,10 +264,10 @@ export default function Runtime() {
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--accent)', letterSpacing: '0.16em', textTransform: 'uppercase' }}>
               Scene 03 · API Debounce
             </div>
-            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 26, fontWeight: 400, margin: '12px 0 8px' }}>
+            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-title-xl)', fontWeight: 400, margin: '12px 0 8px' }}>
               Preventing transaction duplicate drops via terminal debounce
             </h3>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: '13.5px', color: 'var(--muted)', lineHeight: 1.55 }}>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', color: 'var(--muted)', lineHeight: 1.55 }}>
               In fintech integrations, preventing duplicate payloads from double-clicking is critical. Rapidly press the payment button: raw clicks fire immediately, while the debounced dispatcher waits for 450ms of calm.
             </p>
             <button

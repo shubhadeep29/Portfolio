@@ -150,10 +150,10 @@ export default function Expertise() {
                 {area.idx}
               </div>
               <h3
-                style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 26, lineHeight: 1.05, letterSpacing: '-0.015em', margin: '14px 0 12px', fontVariationSettings: '"SOFT" 30, "WONK" 1' }}
+                style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 'var(--fs-title-xl)', lineHeight: 1.05, letterSpacing: '-0.015em', margin: '14px 0 12px', fontVariationSettings: '"SOFT" 30, "WONK" 1' }}
                 dangerouslySetInnerHTML={{ __html: area.titleHtml }}
               />
-              <p style={{ fontFamily: 'var(--font-sans)', fontSize: '13.5px', lineHeight: 1.55, color: 'var(--muted)', margin: 0 }}>
+              <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', lineHeight: 1.55, color: 'var(--muted)', margin: 0 }}>
                 {area.desc}
               </p>
             </div>

@@ -49,10 +49,10 @@ export default function Experience() {
                   {a.period}
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 22, margin: '0 0 4px', lineHeight: 1.15, fontVariationSettings: '"SOFT" 30' }}>
+                  <h4 style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 'var(--fs-title-lg)', margin: '0 0 4px', lineHeight: 1.15, fontVariationSettings: '"SOFT" 30' }}>
                     {a.title} <span style={{ fontStyle: 'italic', color: 'var(--muted)', fontWeight: 300 }}>{a.subtitle}</span>
                   </h4>
-                  <p style={{ margin: '4px 0 0', fontSize: '13.5px', color: 'var(--muted)', fontFamily: 'var(--font-sans)', lineHeight: 1.5 }}>
+                  <p style={{ margin: '4px 0 0', fontSize: 'var(--fs-detail)', color: 'var(--muted)', fontFamily: 'var(--font-sans)', lineHeight: 1.5 }}>
                     {a.desc}
                   </p>
                 </div>
@@ -99,7 +99,7 @@ export default function Experience() {
             Operations &amp; Node Map
           </h3>
           <SystemGraph />
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '13.5px', color: 'var(--muted)', marginTop: 18, lineHeight: 1.55 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', color: 'var(--muted)', marginTop: 18, lineHeight: 1.55 }}>
             From high-load government ledger databases to CarPlay systems deployed across UK restaurant fleets and transaction networks in Australia and the US - a track record of globally distributed client engineering.
           </p>
         </div>

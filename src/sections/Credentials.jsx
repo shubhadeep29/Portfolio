@@ -48,10 +48,10 @@ export default function Credentials() {
               {award.ribbon}
             </div>
             <h4
-              style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 26, lineHeight: 1.12, margin: '14px 0 10px', fontVariationSettings: '"SOFT" 30, "WONK" 1', letterSpacing: '-0.01em' }}
+              style={{ fontFamily: 'var(--font-serif)', fontWeight: 400, fontSize: 'var(--fs-title-xl)', lineHeight: 1.12, margin: '14px 0 10px', fontVariationSettings: '"SOFT" 30, "WONK" 1', letterSpacing: '-0.01em' }}
               dangerouslySetInnerHTML={{ __html: award.titleHtml }}
             />
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, color: 'var(--muted)', lineHeight: 1.5, margin: 0 }}>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--fs-detail)', color: 'var(--muted)', lineHeight: 1.5, margin: 0 }}>
               {award.desc}
             </p>
             <span style={{ position: 'absolute', top: 18, right: 22, fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--ink)' }}>

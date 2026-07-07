@@ -15,7 +15,7 @@ function ContactRow({ dt, children }) {
       alignItems: 'baseline',
     }}>
       <dt style={{ fontFamily: 'var(--font-mono)', fontSize: '9.5px', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'oklch(75% 0.05 80)' }}>{dt}</dt>
-      <dd style={{ margin: 0, fontFamily: 'var(--font-serif)', fontSize: 17, fontVariationSettings: '"SOFT" 30' }}>{children}</dd>
+      <dd style={{ margin: 0, fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-body)', fontVariationSettings: '"SOFT" 30' }}>{children}</dd>
     </div>
   )
 }
@@ -45,7 +45,7 @@ export default function Contact() {
           }}>
             Write a <span style={{ fontStyle: 'italic', color: 'var(--accent)', fontWeight: 300 }}>message,</span> propose a system, ask a question.
           </h2>
-          <p style={{ marginTop: 24, maxWidth: 540, fontSize: 18, lineHeight: 1.55, color: 'var(--ink-2)' }}>
+          <p style={{ marginTop: 24, maxWidth: 540, fontSize: 'var(--fs-body-lg)', lineHeight: 1.55, color: 'var(--ink-2)' }}>
             Available for remote consulting, contract mobile architectures, and senior technical roles. Specializing in React Native performance optimizations and enterprise Node/PHP workflows.
           </p>
         </div>
@@ -84,7 +84,7 @@ export default function Contact() {
             </ContactRow>
             <div style={{ borderBottom: 0, display: 'grid', gridTemplateColumns: '110px 1fr', gap: 16, padding: '16px 0', alignItems: 'baseline' }}>
               <dt style={{ fontFamily: 'var(--font-mono)', fontSize: '9.5px', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'oklch(75% 0.05 80)' }}>Resume</dt>
-              <dd style={{ margin: 0, fontFamily: 'var(--font-serif)', fontSize: 17 }}>
+              <dd style={{ margin: 0, fontFamily: 'var(--font-serif)', fontSize: 'var(--fs-body)' }}>
                 <a href="Shubhadeep_resume.md" download style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px dotted oklch(75% 0.05 80)' }}>
                   ↓ Download MD Resume
                 </a>
